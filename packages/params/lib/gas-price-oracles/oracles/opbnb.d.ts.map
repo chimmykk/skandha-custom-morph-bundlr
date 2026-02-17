@@ -1,0 +1,1 @@
+{"version":3,"file":"opbnb.d.ts","sourceRoot":"","sources":["../../../src/gas-price-oracles/oracles/opbnb.ts"],"names":[],"mappings":"AACA,OAAO,EAAE,gBAAgB,EAAE,MAAM,cAAc,CAAC;AAEhD,wBAAsB,cAAc,CAClC,MAAM,GAAE,MAAM,GAAG,SAAqB,GACrC,OAAO,CAAC,gBAAgB,CAAC,CAE3B"}

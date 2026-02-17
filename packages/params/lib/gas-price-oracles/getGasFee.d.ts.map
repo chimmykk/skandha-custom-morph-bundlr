@@ -1,0 +1,1 @@
+{"version":3,"file":"getGasFee.d.ts","sourceRoot":"","sources":["../../src/gas-price-oracles/getGasFee.ts"],"names":[],"mappings":"AACA,OAAO,EAAE,SAAS,EAAE,MAAM,QAAQ,CAAC;AACnC,OAAO,EACL,gBAAgB,EAChB,cAAc,EAEf,MAAM,WAAW,CAAC;AAEnB,eAAO,MAAM,SAAS,YACX,MAAM,YACL,UAAU,eAAe,6BAEzB,cAAc,KACvB,QAAQ,gBAAgB,CAqC1B,CAAC"}

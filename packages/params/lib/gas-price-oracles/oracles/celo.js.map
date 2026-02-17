@@ -1,0 +1,1 @@
+{"version":3,"file":"celo.js","sourceRoot":"","sources":["../../../src/gas-price-oracles/oracles/celo.ts"],"names":[],"mappings":"AAAA,OAAO,EAAE,kBAAkB,EAAE,MAAM,SAAS,CAAC;AAG7C,MAAM,CAAC,KAAK,UAAU,aAAa,CACjC,SAA6B,SAAS;IAEtC,OAAO,kBAAkB,CAAC,6BAA6B,EAAE,MAAM,CAAC,CAAC;AACnE,CAAC"}
