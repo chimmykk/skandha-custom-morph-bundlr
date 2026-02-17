@@ -139,3 +139,10 @@ packages/contracts/.env
 packages/contracts/broadcast/*/*/*
 packages/contracts/out/
 packages/cli/.git-data.json
+
+# Lock files
+bun.lock
+
+# Private keys
+*.key
+*.pem
